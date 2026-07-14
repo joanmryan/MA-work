@@ -1,0 +1,55 @@
+Loc,LocID,Col,Ruler,Ruler2,Yrule,YInd,NatInd,Conflict.Index
+Angola,AGO,Y,Portugal,Other,1886,1975,Violent,2684.52381
+Burundi,BDI,Y,Belgium,Other,.,1962,Non-violent,.
+Benin,BEN,Y,France,France,.,1960,Non-violent,.
+Burkina Faso,BFA,Y,France,France,.,1960,Non-violent,.
+Botswana,BWA,Y,Britain,Britain,.,1966,Non-violent,12.5
+Central African Republic,CAF,Y,France,France,.,1960,Non-violent,.
+Cote d'Ivoire,CIV,Y,France,France,.,1960,Non-violent,59.52380952
+Cameroon,CMR,Y,France,France,.,1960,Non-violent,235.0952381
+Democratic Republic of the Congo,COD,Y,Belgium,Other,.,1960,Non-violent,2827.333333
+Congo,COG,Y,France,France,.,1960,Non-violent,836.1904762
+Comoros,COM,Y,France,France,.,1975,Non-violent,.
+Cabo Verde,CPV,Y,Portugal,Other,.,1975,Violent,95.23809524
+Djibouti,DJI,Y,France,France,.,1977,Non-violent,812.45
+Algeria,DZA,Y,France,France,1830,1962,Violent,.
+Egypt,EGY,Y,Britain,Britain,.,1922,Non-violent,.
+Eritrea,ERI,Y,Italy,Other,.,1950,Non-violent,.
+Ethiopia,ETH,N,Independent,Independent,.,.,.,.
+Gabon,GAB,Y,France,France,.,1960,Non-violent,1970
+Ghana,GHA,Y,Britain,Britain,.,1957,Non-violent,1967
+Guinea,GIN,Y,France,France,.,1958,Non-violent,615.0526316
+Gambia,GMB,Y,Britain,Britain,.,1965,Non-violent,111.8421053
+Guinea-Bissau,GNB,Y,Portugal,Other,.,1973,Violent,1983.5
+Equatorial Guinea,GNQ,Y,Spain,Other,.,1968,Non-violent,306.5238095
+Kenya,KEN,Y,Britain,Britain,.,1963,Non-violent,1973
+Liberia,LBR,N,Independent,Independent,.,.,.,.
+Libya,LBY,Y,Italy,Other,.,1951,Non-violent,356.2
+Lesotho,LSO,Y,Britain,Britain,.,1966,Non-violent,1976
+Morocco,MAR,Y,France,France,.,1956,Non-violent,1966
+Madagascar,MDG,Y,France,France,.,1960,Violent,.
+Mali,MLI,Y,France,France,.,1960,Non-violent,502.952381
+Mozambique,MOZ,Y,Portugal,Other,.,1975,Violent,2434.52381
+Mauritania,MRT,Y,France,France,.,1960,Non-violent,416.6666667
+Mauritius,MUS,Y,Britain,Britain,.,1968,Non-violent,59.52380952
+Malawi,MWI,Y,Britain,Britain,.,1964,Non-violent,31.22222222
+Namibia,NAM,Y,Britain,Britain,.,1966,Non-violent,.
+Niger,NER,Y,France,France,.,1960,Non-violent,190.4761905
+Nigeria,NGA,Y,Britain,Britain,.,1960,Non-violent,1422.428571
+Rwanda,RWA,Y,Belgium,Other,.,1962,Violent,1972
+Sudan,SDN,Y,Britain,Britain,.,1956,Non-violent,
+Senegal,SEN,Y,France,France,.,1960,Non-violent,
+Sierra Leone,SLE,Y,Britain,Britain,.,1961,Non-violent,
+Somalia,SOM,Y,Britain,Britain,.,1960,Non-violent,
+South Sudan,SSD,Y,Britain,Britain,.,1956,Non-violent,
+Sao Tome and Principe,STP,Y,Portugal,Other,.,1975,Non-violent,
+Swaziland,SWZ,Y,Britain,Britain,.,1968,Non-violent,
+Seychelles,SYC,Y,Britain,Britain,.,1976,Non-violent,
+Chad,TCD,Y,France,France,.,1960,Non-violent,
+Togo,TGO,Y,France,France,.,1960,Non-violent,
+Tunisia,TUN,Y,France,France,.,1956,Non-violent,
+Tanzania,TZA,Y,Britain,Britain,.,1961,Non-violent,
+Uganda,UGA,Y,Britain,Britain,.,1962,Non-violent,
+South Africa,ZAF,Y,Britain,Britain,.,1961,Non-violent,
+Zambia,ZMB,Y,Britain,Britain,.,1964,Non-violent,
+Zimbabwe,ZWE,Y,Britain,Britain,.,1980,Violent,
